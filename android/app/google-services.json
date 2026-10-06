@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227867729367",
+    "project_id": "grocery-pre-order-and-pickup",
+    "storage_bucket": "grocery-pre-order-and-pickup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227867729367:android:7fe5e3a007e24863b23f92",
+        "android_client_info": {
+          "package_name": "com.example.grocery_app_sas_full"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfLb4q64KYlabin7FPCq_Y_-u6lQL8v1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
